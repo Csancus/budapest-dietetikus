@@ -91,6 +91,32 @@ Kihagyva: márkás termékek (forcapil, vichy, kerastase, varga hajcseppek).
 
 ---
 
+## 1.10 Versenytárs-rés klaszter — 13 oldal (2026-09-10) ⭐ SPORT-fókusz
+
+23 budapesti versenytárs on-page kulcsszavaiból azok, amikre nálunk nem volt oldal. Generátor: `_build/gen.js` + `_build/data/*.js`, ellenőrző: `_build/lint.js`, bekötő: `_build/integrate.js`. SV-adat nincs (nem Ahrefs-export, hanem versenytárs-térkép), ezért a sorrend a versenytárs-gyakoriság szerint van.
+
+| Oldal | Fő kulcsszó | Versenytársak, akik célozzák |
+|---|---|---|
+| `/sportdietetikus` (pillér) | sportdietetikus budapest, sportdietetikai tanácsadás | Wáberer, Gasztro Centrum, BHC, Planned Performance |
+| `/sportdietetikus/sporttaplalkozas-alapjai` | sporttáplálkozás alapjai, sportolói étrend | Planned Performance, dietataposo |
+| `/sportdietetikus/edzes-elott-es-utan-mit-egyek` | mit egyek edzés előtt, edzés utáni étkezés | TE, egeszsegkalauz, dietetikusod |
+| `/sportdietetikus/fogyas-sportolas-mellett` | fogyás sportolás mellett, edzek de nem fogyok | – (rés) |
+| `/cukorbetegseg-etrend` | cukorbetegség étrend, 2-es típusú cukorbetegség diéta | Halom, Detty, Doktor24, Életmód Orvosi Központ |
+| `/eletmodvaltas` | életmódváltás, életmódváltás hogyan kezdjem | Bősze, 100+OK, dietetikusod |
+| `/elhizas-kezelese` | elhízás kezelése, túlsúly kezelése, evészavar | WellWay, GasztroKlinika |
+| `/glukozmonitor` | glükózmonitor, cgm szenzor | WellWay (glükózmonitor) – piaci rés, nincs dietetikusi cikk |
+| `/low-fodmap-dieta` | low fodmap diéta, fodmap lista, ibs étrend | GasztroKlinika, Gasztro Centrum |
+| `/menopauza-etrend` | menopauza étrend, változókor fogyás | Wáberer (egyedül) |
+| `/specialis-dietak` | speciális diéták, gluténmentes laktózmentes étrend | Déli Klinika, Allergiaközpont |
+| `/kaloriatablazat` | kalóriatáblázat (130 tétel, kereshető) | dietetikusbudapest.hu (30 tétel), diet.hu |
+| `/telefonos-dietetikai-konzultacio` | telefonos dietetikai konzultáció | BHC |
+
+Kulcsszó-ellenőrzés: lint 0 figyelmeztetés (title ≤65, meta ≤160, fő kulcsszó title+H1+első bekezdés, minden kulcsszó a törzsben, ≥5 CTA, ≥4 belső link, GYIK 5, JSON-LD valid, tag-egyensúly).
+
+**Kannibalizáció-figyelés:** `/dietetikus-testsulykontroll` (szolgáltatás) · `/elhizas-kezelese` (BMI 30+, orvosi keret) · `/sportdietetikus/fogyas-sportolas-mellett` (edző ember) · `/eletmodvaltas` (kezdő, folyamat) – négy eltérő szándék, de GSC-ben 3 hónap után nézni, melyik query melyikre jön.
+
+---
+
 # 2. rész — TODO 🔜
 
 Az alábbi kulcsszócsoportok megérkeztek, de **még nem készültek el.**

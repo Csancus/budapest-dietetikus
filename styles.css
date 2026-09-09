@@ -583,3 +583,10 @@
       .hero__media{align-self:stretch}
       .hero .portrait{aspect-ratio:auto;height:100%;min-height:160px}
     }
+
+/* Tudástár-doboz (kereszthivatkozás) – közös, hogy a szolgáltatás-oldalakon is stílusos legyen */
+.cluster{margin:30px 0;padding:18px 22px;background:var(--brand-tint,#eef5f0);border:1px solid var(--line,#e2e4d8);border-radius:12px}
+.cluster__t{margin:0 0 10px;font-weight:700;color:var(--brand-dark,#1f4a37);font-size:1rem}
+.cluster__l{margin:0;padding-left:1.15em}
+.cluster__l li{margin:.32em 0;line-height:1.45}
+.cluster__l a{color:var(--brand-dark,#1f4a37)}
