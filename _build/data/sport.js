@@ -4,7 +4,11 @@
 
 const PARENT = { href: '/sportdietetikus', name: 'Sportdietetikus' };
 const IMG = {
-  a: '/images/blog/rostfogyasztas-noveles-zoldsegek.webp',
+  a: '/images/blog/sportdietetikus-futo-rajthelyzet.webp',
+  f: '/images/blog/sporttaplalkozas-etel-elokeszites-dobozok.webp',
+  g: '/images/blog/edzes-utani-etkezes-tal.webp',
+  h: '/images/blog/fogyas-sportolas-sulyzos-edzes.webp',
+  v: '/images/blog/versenysportolo-triatlon-kerekpar.webp',
   b: '/images/blog/eletmodvaltas-kiegyensulyozott-etkezes.webp',
   c: '/images/blog/tartos-faradtsag-etrend-vercukor.webp',
   d: '/images/blog/ki-az-a-dietetikus-egeszseges-etrend.webp',
@@ -22,13 +26,15 @@ const CLUSTER = {
     { href: '/sportdietetikus/sporttaplalkozas-alapjai', label: 'Sporttáplálkozás alapjai – energia, szénhidrát, fehérje, zsír számokban' },
     { href: '/sportdietetikus/edzes-elott-es-utan-mit-egyek', label: 'Mit egyek edzés előtt és után? Időzítés és konkrét adagok' },
     { href: '/sportdietetikus/fogyas-sportolas-mellett', label: 'Fogyás sportolás mellett – zsírt veszíteni, izmot megtartani' },
+    { href: '/sportdietetikus/versenysportoloi-program', label: 'Versenysportolói program – 3 hónapos, edzésperiódusokhoz igazított étrend' },
     { href: '/testosszetetel-meres', label: 'Testösszetétel-mérés – a sportdietetika alapmérése' }
   ]
 };
 const RELATED = [
-  { href: '/sportdietetikus/sporttaplalkozas-alapjai', img: IMG.a, alt: 'Teljes értékű gabonák és zöldségek – a sporttáplálkozás szénhidrát- és rostforrásai', title: 'Sporttáplálkozás alapjai – energia, szénhidrát, fehérje, zsír' },
-  { href: '/sportdietetikus/edzes-elott-es-utan-mit-egyek', img: IMG.b, alt: 'Kiegyensúlyozott tányér – edzés előtti és utáni étkezés', title: 'Mit egyek edzés előtt és után?' },
-  { href: '/sportdietetikus/fogyas-sportolas-mellett', img: IMG.c, alt: 'Energia és vércukor – fogyás sportolás mellett', title: 'Fogyás sportolás mellett – zsírt veszíteni, izmot megtartani' },
+  { href: '/sportdietetikus/sporttaplalkozas-alapjai', img: IMG.f, alt: 'Előre elkészített ételdobozok – a sporttáplálkozás alapjai', title: 'Sporttáplálkozás alapjai – energia, szénhidrát, fehérje, zsír' },
+  { href: '/sportdietetikus/edzes-elott-es-utan-mit-egyek', img: IMG.g, alt: 'Edzés utáni tál – edzés előtti és utáni étkezés', title: 'Mit egyek edzés előtt és után?' },
+  { href: '/sportdietetikus/fogyas-sportolas-mellett', img: IMG.h, alt: 'Súlyzós edzés – fogyás sportolás mellett', title: 'Fogyás sportolás mellett – zsírt veszíteni, izmot megtartani' },
+  { href: '/sportdietetikus/versenysportoloi-program', img: IMG.v, alt: 'Triatlonista kerékpáron versenyen – versenysportolói program', title: 'Versenysportolói program – 3 hónap, edzésperiódusokhoz igazítva' },
   { href: '/testosszetetel-meres', img: IMG.d, alt: 'Testösszetétel-mérés – izom, zsír, alapanyagcsere', cat: 'Felmérés', title: 'Testösszetétel-mérés – mit mutat meg a mérleg helyett?' }
 ];
 const MED = 'ez az oldal általános tájékoztató jellegű, és nem helyettesíti az egyéni sportdietetikai vagy sportorvosi tanácsadást. Versenysportban a táplálékkiegészítők használata előtt a doppingszabályokat és a sportorvos véleményét mindig egyeztetni kell. Betegség, terhesség vagy 18 év alatti sportoló esetén az étrend orvosi felügyeletet igényel.';
@@ -54,8 +60,8 @@ module.exports = [
     h1: 'Sportdietetikus Budapesten – étrend, ami az edzésedhez igazodik',
     cat: 'Sportdietetika',
     kw: ['sportdietetikus', 'sportdietetikai tanácsadás', 'sportdietetikus budapest', 'sportspecifikus táplálkozás', 'sportolói étrend', 'sporttáplálkozási tanácsadás'],
-    hero: IMG.b,
-    heroAlt: 'Kiegyensúlyozott tányér fehérjével és lassú szénhidráttal – a sportdietetikus étrendje az edzésterhelésből indul ki',
+    hero: IMG.a,
+    heroAlt: 'Futó rajthelyzetben az atlétikai pályán – a sportdietetikus étrendje az edzésterhelésből indul ki',
     date: '2026-09-10',
     lede: 'Edzel, figyelsz az étkezésre, és mégis: elakad a fogyás, lassan regenerálódsz, ingadozik a teljesítményed. Sportdietetikusként azt nézem meg, amit egy edzésterv nem lát: mennyit éget a tested valójában, mikor és mit eszel a terheléshez képest, és rendben vannak-e a hormonjaid, amik a regenerációt viszik.',
     about: { '@type': 'MedicalSpecialty', name: 'Sportdietetika', alternateName: ['Sporttáplálkozás', 'Sportspecifikus dietetika'] },
@@ -104,7 +110,7 @@ module.exports = [
 <li><strong>Írásos terv.</strong> Edzésnapra és pihenőnapra külön étrendi keret, konkrét grammokkal és étkezési időkkel. Nem menü, amit két hét után eldobsz, hanem szerkezet, amit a saját ételeiddel töltesz meg.</li>
 <li><strong>Kontroll.</strong> Négy-hat hét után újramérjük a testösszetételt. A mérlegszám sportolónál félrevezető: lehet, hogy egy kilót fogytál, de közben két kiló zsírt adtál le és egy kiló izmot építettél.</li>
 </ol>
-<p>Versenysportolóknak külön, három hónapos programot dolgoztam ki: komplex állapotfelmérés, edzésperiódusokhoz igazított étrend, hormonegyensúly-értékelés és étrend-kiegészítő beállítás egyben. Erre egyedi ajánlatot adok, írj vagy hívj. Aki nem tud személyesen jönni, annak az <a href="/online-dietetikai-konzultacio">online konzultáció</a> is megy, csak a testösszetétel-mérés marad ki.</p>`
+<p>Versenysportolóknak külön, három hónapos <a href="/sportdietetikus/versenysportoloi-program">versenysportolói programot</a> dolgoztam ki: komplex állapotfelmérés, edzésperiódusokhoz igazított étrend, hormonegyensúly-értékelés és étrend-kiegészítő beállítás egyben. Aki nem tud személyesen jönni, annak az <a href="/online-dietetikai-konzultacio">online konzultáció</a> is megy, csak a testösszetétel-mérés marad ki.</p>`
       },
       {
         id: 'sportagak',
@@ -141,13 +147,13 @@ module.exports = [
       {
         id: 'arak',
         h2: 'Árak és időpontfoglalás',
-        html: `<p>A sportdietetikai tanácsadás a <a href="/arak">START konzultációval</a> indul (29 000 Ft), ami tartalmazza a testösszetétel-mérést, a hormonprofilt, az ásványianyag-vizsgálatot és az írásos terápiás tervet. A kontroll és a több hónapos programok ára az <a href="/arak">Árak</a> oldalon szerepel, versenysportolói programra egyedi ajánlatot adok. Sportdietetikus Budapest IX. kerületében: a rendelő a Közvágóhíd közelében van, hétfőtől péntekig 10 és 20 óra között, előre egyeztetett időpontban. Ha másik kerületből vagy az agglomerációból jönnél, a <a href="/dietetikus-budapest-es-kornyeke">területek</a> oldalon nézd meg a megközelítést.</p>`
+        html: `<p>A sportdietetikai tanácsadás a <a href="/arak">START konzultációval</a> indul (29 000 Ft), ami tartalmazza a testösszetétel-mérést, a hormonprofilt, az ásványianyag-vizsgálatot és az írásos terápiás tervet. A kontroll és a több hónapos programok ára az <a href="/arak">Árak</a> oldalon szerepel; a <a href="/sportdietetikus/versenysportoloi-program">versenysportolói program</a> 150 000 Ft, három hónapra. Sportdietetikus Budapest IX. kerületében: a rendelő a Közvágóhíd közelében van, hétfőtől péntekig 10 és 20 óra között, előre egyeztetett időpontban. Ha másik kerületből vagy az agglomerációból jönnél, a <a href="/dietetikus-budapest-es-kornyeke">területek</a> oldalon nézd meg a megközelítést.</p>`
       }
     ],
     faq: [
       { q: 'Mi a különbség dietetikus és sportdietetikus között?', a: 'A sportdietetikus dietetikus, aki ráépülő szakképzésben sporttáplálkozást tanult: edzésterheléshez igazított energia- és szénhidrátszámítást, tápanyag-időzítést, testkompozíció-változtatást és a sportolói hormonális eltérések kezelését. Én klinikai dietetikusként a Pécsi Tudományegyetem posztgraduális sportdietetikus képzését végeztem el.' },
       { q: 'Hobbisportolóként is érdemes sportdietetikushoz menni?', a: 'Igen, sőt a leggyakoribb páciensem a heti 3–5 alkalmat edző, dolgozó felnőtt, akinél a fogyás elakadt vagy a regeneráció lassú. Náluk jellemzően az időzítés és a fehérjemennyiség rendezése hoz gyors, mérhető változást.' },
-      { q: 'Mennyibe kerül a sportdietetikai tanácsadás Budapesten?', a: 'Nálam a START konzultáció 29 000 Ft, ebben testösszetétel-mérés, hormonprofil, ásványianyag-vizsgálat és írásos terv van. A kontroll és a több hónapos programok díja az Árak oldalon szerepel; versenysportolói programra egyedi árat adok.' },
+      { q: 'Mennyibe kerül a sportdietetikai tanácsadás Budapesten?', a: 'Nálam a START konzultáció 29 000 Ft, ebben testösszetétel-mérés, hormonprofil, ásványianyag-vizsgálat és írásos terv van. A kontroll és a több hónapos programok díja az Árak oldalon szerepel; a három hónapos versenysportolói program 150 000 Ft.' },
       { q: 'Kell-e fehérjeport szednem, ha edzek?', a: 'Csak akkor, ha ételből nem jön össze a napi 1,4–2 g/testsúlykilogramm fehérje. Egy 70 kilós embernek ez 100–140 g, ami húsból, halból, tojásból, túróból, hüvelyesből a legtöbbször kihozható. A fehérjepor kényelmi eszköz, nem kötelező.' },
       { q: 'Online is működik a sportdietetikai tanácsadás?', a: 'Igen. Az étkezési és edzésnapló, a labor és az étrendi terv online is megy. Ami kimarad, az a testösszetétel-mérés. Ha van a közeledben megbízható bioimpedancia-mérés, annak az eredményével online is tudok dolgozni.' }
     ],
@@ -156,7 +162,7 @@ module.exports = [
     reviewsTitle: 'Vélemények a dietetikai munkámról',
     reviewLead: SPORT_LEAD,
     conv: CONV_SPORT,
-    related: RELATED.slice(0, 4),
+    related: [RELATED[0], RELATED[1], RELATED[2], RELATED[3]],
     extraLd: [{
       '@type': 'Service',
       '@id': 'https://www.budapest-dietetikus.hu/sportdietetikus#service',
@@ -178,8 +184,8 @@ module.exports = [
     h1: 'A sporttáplálkozás alapjai – a sportolói étrend számokban',
     cat: 'Sportdietetika',
     kw: ['sporttáplálkozás alapjai', 'sportolói étrend', 'sporttáplálkozás', 'fehérje sportolóknak', 'szénhidrát edzéshez', 'folyadékpótlás sportolás'],
-    hero: IMG.d,
-    heroAlt: 'Teljes értékű gabona, zöldség és fehérjeforrás egy tányéron – a sporttáplálkozás alapanyagai',
+    hero: IMG.f,
+    heroAlt: 'Előre elkészített ételdobozok rizzsel, zöldséggel és fehérjével – a sporttáplálkozás alapja a tervezés',
     date: '2026-09-10',
     lede: 'A <strong>sporttáplálkozás alapjai</strong> nem titkos étrendek, hanem néhány szám, amit a testsúlyodra és az edzésmennyiségedre kell vetíteni. Itt összeszedtem őket táblázatban, sportágtípus szerint, és leírom, hol téved a legtöbb hobbisportoló.',
     about: { '@type': 'Thing', name: 'Sporttáplálkozás', alternateName: ['Sportolói étrend', 'Sport nutrition'] },
@@ -292,7 +298,7 @@ module.exports = [
     reviewsTitle: 'Vélemények a dietetikai munkámról',
     reviewLead: SPORT_LEAD,
     conv: CONV_SPORT,
-    related: [RELATED[1], RELATED[2], RELATED[3], { href: '/sportdietetikus', img: IMG.e, alt: 'Sportdietetikus Budapesten – holisztikus szemlélet', title: 'Sportdietetikus Budapesten – kinek, mikor, hogyan' }]
+    related: [RELATED[1], RELATED[2], RELATED[3], { href: '/sportdietetikus', img: IMG.a, alt: 'Futó rajthelyzetben – sportdietetikus Budapesten', title: 'Sportdietetikus Budapesten – kinek, mikor, hogyan' }]
   },
 
   // ---------------------------------------------------- EDZÉS ELŐTT / UTÁN
@@ -304,8 +310,8 @@ module.exports = [
     h1: 'Mit egyek edzés előtt és után? Időzítés és konkrét adagok',
     cat: 'Sportdietetika',
     kw: ['mit egyek edzés előtt', 'edzés utáni étkezés', 'edzés előtti étkezés', 'edzés után mit egyek', 'mennyivel egyek edzés előtt', 'reggeli edzés éhgyomorra'],
-    hero: IMG.b,
-    heroAlt: 'Kiegyensúlyozott, könnyű étel – az edzés előtti étkezés alapja',
+    hero: IMG.g,
+    heroAlt: 'Edzés utáni tál zöldséggel, gabonával és fehérjével – így néz ki a regeneráció a tányéron',
     date: '2026-09-10',
     lede: 'A „<strong>mit egyek edzés előtt</strong>” kérdésre a legtöbb válasz egy tipp: banán. A valóságban az időzítés dönt: mennyi idő van az edzésig, mennyi ideig tart, és mi jön utána. Itt kapsz egy egyszerű időtáblát, konkrét adagokat grammban, és a három leggyakoribb helyzet megoldását.',
     about: { '@type': 'Thing', name: 'Edzés körüli táplálkozás', alternateName: ['Edzés előtti étkezés', 'Edzés utáni étkezés', 'Tápanyag-időzítés'] },
@@ -402,8 +408,8 @@ module.exports = [
     h1: 'Fogyás sportolás mellett – zsírt veszíteni, izmot megtartani',
     cat: 'Sportdietetika',
     kw: ['fogyás sportolás mellett', 'fogyás edzéssel', 'izomtömeg megtartása fogyás alatt', 'edzek de nem fogyok', 'testzsír csökkentés', 'testkompozíció'],
-    hero: IMG.c,
-    heroAlt: 'Kiegyensúlyozott étkezés és stabil energia – a fogyás sportolás mellett a fehérjén és az időzítésen áll',
+    hero: IMG.h,
+    heroAlt: 'Súlyzós guggolás az edzőteremben – fogyás sportolás mellett az izom megtartásán áll',
     date: '2026-09-10',
     lede: 'A <strong>fogyás sportolás mellett</strong> más, mint a fogyás mozgás nélkül. Az edzésnek üzemanyag kell, az izomnak fehérje, és a mérleg hazudik: lehet, hogy két kiló zsírt adtál le, miközben a szám alig mozdult. Itt leírom, hogyan állítsd be a kalóriahiányt úgy, hogy a teljesítményed és az izmod megmaradjon.',
     about: { '@type': 'Thing', name: 'Testzsírcsökkentés sportolóknál', alternateName: ['Fogyás edzéssel', 'Testkompozíció-változtatás'] },

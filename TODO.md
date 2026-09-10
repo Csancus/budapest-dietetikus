@@ -60,12 +60,12 @@ A térképes találatokban a kategória után a **legerősebb tényező**, és a
 Kész és bekötve (nav „Sportdietetika”, footer-oszlop + tudástár-blokk, űrlap-opció, sitemap 180 URL, kereszthivatkozások 8 meglévő oldalról, `styles.css?v=164` a `.cluster` közös stílussal). Részletek: `KULCSSZAVAK.md` 1.10. Újragenerálás: `node _build/gen.js && node _build/integrate.js && node _build/lint.js`.
 
 Hátra, user döntése kell:
-- **Sport-témájú fotók hiányoznak.** A 4 sport-oldal hero-képe a meglévő étel-fotókból van. Egy futó/edzőtermi + egy tányér-előkészítés kép a képminőséget és a CTR-t is emelné (`/images/blog/`, webp, 1100×749).
-- **Főoldal szakterület-kártyák:** 6 kártya 3 oszlopban; a Sportdietetika 7. kártya eltörné a rácsot. Javaslat: 9 kártya (+ Sportdietetika, + Cukorbetegség/vércukor, + Menopauza).
+- ~~Sport-témájú fotók~~ ✅ 2026-09-10: 5 Pexels-fotó (ingyenes licenc, forrásmegjelölés nem kötelező) a 4 sport-oldalon + versenysportolói programon.
+- Főoldal kártyák: user döntés 2026-09-10 – marad a 6, nem kell mindent kitenni.
 - **Telefonos konzultáció díja:** az oldal „a személyes kontrollal azonos, 30/50 perc” szöveggel az Árak oldalra utal, ahol nincs kontroll-díj kiírva. Vagy kiírjuk ott (ronaybarbara.hu: 38 500 / 30 000 Ft), vagy a telefonos oldalon konkrét összeg.
-- **Versenysportolói program:** a sport-pillér „egyedi ajánlat”-ot mond; a ronaybarbara.hu-n 150 000 Ft-os 3 hónapos Sport Kontroll csomag van. Ha ide kerül az ár, a CTR jobb lesz.
+- ~~Versenysportolói program~~ ✅ aloldal: , 150 000 Ft / 3 hónap, Service schema.
 - **PTE posztgraduális sportdietetikus** állítás a ronaybarbara.hu /rolunk alapján; a JSON-LD hasCredential-be még nincs felvéve (`ir-dieta.html` sablon Person-node). Ha Barbara megerősíti, felvesszük.
-- GSC: 13 URL kézi indexeltetése; 3 hónap után a fogyás-témájú 4 oldal kannibalizáció-ellenőrzése.
+- GSC: a sitemap frissült (181 URL), a Google magától olvassa; 3 hónap után a fogyás-témájú 4 oldal kannibalizáció-ellenőrzése.
 
 ## 3. Kész ✅
 

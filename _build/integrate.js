@@ -18,7 +18,28 @@ function walk(dir, out = []) {
   return out;
 }
 
-const FOOTER_BLOCK = `    <div class="footer-areas"><h4>Sportdietetika és új témák – tudástár</h4><div class="footer-areas__grid"><a href="/sportdietetikus">Sportdietetikus Budapesten</a><a href="/sportdietetikus/sporttaplalkozas-alapjai">Sporttáplálkozás alapjai</a><a href="/sportdietetikus/edzes-elott-es-utan-mit-egyek">Mit egyek edzés előtt és után?</a><a href="/sportdietetikus/fogyas-sportolas-mellett">Fogyás sportolás mellett</a><a href="/cukorbetegseg-etrend">Cukorbetegség étrend</a><a href="/glukozmonitor">Glükózmonitor (CGM)</a><a href="/eletmodvaltas">Életmódváltás</a><a href="/elhizas-kezelese">Elhízás kezelése</a><a href="/menopauza-etrend">Menopauza étrend</a><a href="/low-fodmap-dieta">Low FODMAP diéta</a><a href="/specialis-dietak">Speciális diéták</a><a href="/kaloriatablazat">Kalóriatáblázat</a><a href="/telefonos-dietetikai-konzultacio">Telefonos konzultáció</a></div></div>\n`;
+// A tudástár-blokk linkjei a pages.js-ből jönnek, így minden új oldal automatikusan a footerbe kerül.
+const SHORT = {
+  'sportdietetikus': 'Sportdietetikus Budapesten',
+  'sportdietetikus/sporttaplalkozas-alapjai': 'Sporttáplálkozás alapjai',
+  'sportdietetikus/edzes-elott-es-utan-mit-egyek': 'Mit egyek edzés előtt és után?',
+  'sportdietetikus/fogyas-sportolas-mellett': 'Fogyás sportolás mellett',
+  'sportdietetikus/versenysportoloi-program': 'Versenysportolói program',
+  'cukorbetegseg-etrend': 'Cukorbetegség étrend',
+  'glukozmonitor': 'Glükózmonitor (CGM)',
+  'eletmodvaltas': 'Életmódváltás',
+  'elhizas-kezelese': 'Elhízás kezelése',
+  'menopauza-etrend': 'Menopauza étrend',
+  'low-fodmap-dieta': 'Low FODMAP diéta',
+  'specialis-dietak': 'Speciális diéták',
+  'kaloriatablazat': 'Kalóriatáblázat',
+  'telefonos-dietetikai-konzultacio': 'Telefonos konzultáció'
+};
+const BLOCK_TITLE = 'Sportdietetika és új témák – tudástár';
+const BLOCK_START = `    <div class="footer-areas"><h4>${BLOCK_TITLE}</h4>`;
+const FOOTER_BLOCK = BLOCK_START + '<div class="footer-areas__grid">' +
+  pages.map(p => `<a href="/${p.slug}">${SHORT[p.slug] || p.h1.replace(/<[^>]+>/g, '')}</a>`).join('') +
+  '</div></div>\n';
 
 let touched = 0;
 for (const file of walk(ROOT)) {
@@ -36,10 +57,16 @@ for (const file of walk(ROOT)) {
   if (!s.includes('<option>Sportdietetikai tanácsadás</option>')) {
     s = s.replace(/(<option>Testsúlykontroll<\/option>)(\r?\n\s*)/, '$1$2<option>Sportdietetikai tanácsadás</option>$2');
   }
-  // d) footer tudástár blokk
-  if (!s.includes('Sportdietetika és új témák – tudástár')) {
-    s = s.replace(/(\s*)(<div class="footer-areas"><h4>Területek)/, '\n' + FOOTER_BLOCK + '$1$2'.replace(/^\s*\n/, ''));
-    s = s.replace(/\n\n(\s*<div class="footer-areas"><h4>Sportdietetika)/, '\n$1');
+  // d) footer tudástár blokk: ha van, de elavult, kicseréljük; ha nincs, beszúrjuk a Területek elé
+  const bs = s.indexOf(BLOCK_START);
+  if (bs >= 0) {
+    const close = '</div></div>';
+    let be = s.indexOf(close, bs) + close.length;
+    if (s.slice(be, be + 2) === '\r\n') be += 2; else if (s[be] === '\n') be += 1;
+    const old = s.slice(bs, be);
+    if (old !== FOOTER_BLOCK) s = s.slice(0, bs) + FOOTER_BLOCK + s.slice(be);
+  } else {
+    s = s.replace(/(\r?\n)(\s*<div class="footer-areas"><h4>Területek)/, '$1' + FOOTER_BLOCK.replace(/\n$/, '') + '$1$2');
   }
   if (s !== before) { fs.writeFileSync(file, s, 'utf8'); touched++; }
 }

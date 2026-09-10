@@ -2,6 +2,7 @@
 'use strict';
 module.exports = [
   ...require('./data/sport.js'),
+  ...require('./data/versenysportolo.js'),
   ...require('./data/cukorbetegseg.js'),
   ...require('./data/eletmodvaltas.js'),
   ...require('./data/elhizas.js'),
