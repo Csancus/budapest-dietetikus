@@ -27,6 +27,24 @@
           "value": "no-store"
         }
       ]
+    },
+    {
+      "source": "/letoltes/ir-dieta-mintaetrend-30-nap.pdf",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://www.budapest-dietetikus.hu/ir-dieta/mintaetrend>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/letoltes/reflux-dieta-mintaetrend-7-nap.pdf",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://www.budapest-dietetikus.hu/reflux/mintaetrend>; rel=\"canonical\""
+        }
+      ]
     }
   ],
   "redirects": [
