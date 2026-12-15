@@ -45,6 +45,15 @@
           "value": "<https://www.budapest-dietetikus.hu/reflux/mintaetrend>; rel=\"canonical\""
         }
       ]
+    },
+    {
+      "source": "/letoltes/low-fodmap-mintaetrend-7-nap.pdf",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://www.budapest-dietetikus.hu/low-fodmap-dieta>; rel=\"canonical\""
+        }
+      ]
     }
   ],
   "redirects": [
