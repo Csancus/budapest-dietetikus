@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.budapest-dietetikus.hu/arak</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/arak</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/rolam</loc><lastmod>2026-09-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/mediamegjelenesek</loc><lastmod>2026-09-05</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/media/rostfogyasztas-belfora-magyarosi-csaba</loc><lastmod>2026-09-05</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -33,16 +33,15 @@
   <url><loc>https://www.budapest-dietetikus.hu/magas-vernyomas/mennyi-szamit-magasnak</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/magas-vernyomas/vernyomas-es-pulzus</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/ir-dieta</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/ir-dieta/tiltolista</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/ir-dieta/mintaetrend</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/ir-dieta/tiltolista</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/ir-dieta/mintaetrend</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/ir-dieta/mit-lehet-enni</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/ir-dieta/receptek</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/autoimmun-betegsegek</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/autoimmun-betegsegek</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/autoimmun-betegsegek/visszafordithatoak</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/autoimmun-betegsegek/hashimoto</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/autoimmun-betegsegek/coliakia</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/autoimmun-betegsegek/gyulladasos-belbetegsegek</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/autoimmun-betegsegek/gyulladascsokkento-etrend</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/egeszseges-eletmod</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/egeszseges-eletmod/egeszseges-taplalkozas</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/egeszseges-eletmod/egeszseges-etelek</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -53,7 +52,7 @@
   <url><loc>https://www.budapest-dietetikus.hu/testosszetetel-meres/modszerek</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
     <url>
     <loc>https://www.budapest-dietetikus.hu/online-dietetikai-konzultacio</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -62,19 +61,16 @@
   <url><loc>https://www.budapest-dietetikus.hu/sziv-es-errendszeri-betegsegek</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/reflux</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/reflux/tunetei</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/reflux/dieta</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/reflux/etrend-tablazat</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/reflux/mit-nem-szabad-enni</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/reflux/dieta</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/reflux/etrend-tablazat</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/reflux/mit-nem-szabad-enni</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/reflux/gyomoreges</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/reflux/csendes-nema-reflux</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/reflux/epes-reflux</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/reflux/receptek</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/reflux/csendes-nema-reflux</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/reflux/epes-reflux</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/reflux/receptek</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/reflux/okai</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/hajhullas</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/hajhullas/okai</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/hajhullas/vitaminok</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/hajhullas/tipusai</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/hajhullas/hormonalis-es-labor</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/hajhullas</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/hajhullas/hormonalis-es-labor</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/hajhullas/szules-utan</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/dietetikus-alsonemedi</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/dietetikus-aszod</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -82,29 +78,29 @@
   <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budakalasz</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budakeszi</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budaors</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-1-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-10-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-11-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-12-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-13-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-14-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-15-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-16-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-17-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-18-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-19-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-2-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-20-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-21-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-22-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-23-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-3-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-4-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-5-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-6-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-7-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-8-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-9-kerulet</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-1-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-10-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-11-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-12-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-13-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-14-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-15-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-16-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-17-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-18-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-19-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-2-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-20-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-21-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-22-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-23-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-3-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-4-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-5-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-6-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-7-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-8-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-9-kerulet</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/dietetikus-budapest-es-kornyeke</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/dietetikus-csomor</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/dietetikus-diosd</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -156,85 +152,85 @@
   <url><loc>https://www.budapest-dietetikus.hu/dietetikus-veresegyhaz</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://www.budapest-dietetikus.hu/dietetikus-esztergom</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.budapest-dietetikus.hu/dietetikus-hatvan</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.budapest-dietetikus.hu/dietetikus-tatabanya</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.budapest-dietetikus.hu/dietetikus-dunaujvaros</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.budapest-dietetikus.hu/dietetikus-szekesfehervar</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.budapest-dietetikus.hu/dietetikus-tata</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.budapest-dietetikus.hu/dietetikus-jaszbereny</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.budapest-dietetikus.hu/dietetikus-cegled</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.budapest-dietetikus.hu/dietetikus-nagykoros</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.budapest-dietetikus.hu/dietetikus-gyongyos</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.budapest-dietetikus.hu/dietetikus-kecskemet</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.budapest-dietetikus.hu/dietetikus-komarom</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.budapest-dietetikus.hu/dietetikus-salgotarjan</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.budapest-dietetikus.hu/dietetikus-szolnok</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -250,7 +246,7 @@
   <url><loc>https://www.budapest-dietetikus.hu/eletmodvaltas</loc><lastmod>2026-09-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/elhizas-kezelese</loc><lastmod>2026-09-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/glukozmonitor</loc><lastmod>2026-09-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.budapest-dietetikus.hu/low-fodmap-dieta</loc><lastmod>2026-09-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.budapest-dietetikus.hu/low-fodmap-dieta</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/menopauza-etrend</loc><lastmod>2026-09-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/specialis-dietak</loc><lastmod>2026-09-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.budapest-dietetikus.hu/kaloriatablazat</loc><lastmod>2026-09-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>

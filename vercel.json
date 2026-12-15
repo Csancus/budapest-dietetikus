@@ -84,6 +84,26 @@
       "source": "/magas-vernyomas-okai",
       "destination": "/magas-vernyomas/okai",
       "permanent": true
+    },
+    {
+      "source": "/hajhullas/okai",
+      "destination": "/hajhullas",
+      "permanent": true
+    },
+    {
+      "source": "/hajhullas/tipusai",
+      "destination": "/hajhullas",
+      "permanent": true
+    },
+    {
+      "source": "/hajhullas/vitaminok",
+      "destination": "/hajhullas/hormonalis-es-labor",
+      "permanent": true
+    },
+    {
+      "source": "/autoimmun-betegsegek/gyulladascsokkento-etrend",
+      "destination": "/autoimmun-betegsegek",
+      "permanent": true
     }
   ]
 }
